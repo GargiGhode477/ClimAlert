@@ -1,0 +1,41 @@
+temperature,humidity,condition,advice
+42,30,Clear,Stay hydrated
+40,35,Clear,Stay hydrated
+38,40,Clear,Stay hydrated
+37,45,Clouds,Stay hydrated
+36,50,Clear,Stay hydrated
+35,55,Clouds,Stay cool
+34,60,Clouds,Stay cool
+33,65,Clouds,Stay cool
+32,70,Clouds,Stay cool
+31,75,Clouds,Stay cool
+30,90,Rain,Carry an umbrella
+29,88,Rain,Carry an umbrella
+28,85,Rain,Carry an umbrella
+27,82,Rain,Carry an umbrella
+26,80,Rain,Carry an umbrella
+25,78,Rain,Carry an umbrella
+24,75,Rain,Carry an umbrella
+23,72,Rain,Carry an umbrella
+22,68,Mist,Drive carefully
+21,65,Mist,Drive carefully
+20,62,Mist,Drive carefully
+19,60,Fog,Drive carefully
+18,58,Fog,Drive carefully
+17,55,Fog,Wear warm clothes
+16,52,Fog,Wear warm clothes
+15,50,Clouds,Wear warm clothes
+14,48,Clouds,Wear warm clothes
+13,45,Clear,Wear warm clothes
+12,42,Clear,Wear warm clothes
+11,40,Clear,Wear warm clothes
+10,38,Clear,Wear warm clothes
+26,45,Clear,Great day to go outside
+27,42,Clear,Great day to go outside
+28,40,Clear,Great day to go outside
+25,50,Clouds,Great day to go outside
+24,55,Clouds,Great day to go outside
+23,60,Clouds,Great day to go outside
+29,48,Clear,Great day to go outside
+30,50,Clear,Great day to go outside
+31,45,Clear,Great day to go outside
